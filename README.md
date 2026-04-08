@@ -1,2 +1,2 @@
 # s3-to-astra-embeddings
-Scalable Spark pipeline to read data from S3, generate embeddings using Azure OpenAI, and store them in Astra DB.
+A scalable vector ingestion pipeline that transforms S3 data into embeddings using Azure OpenAI and stores them in Astra DB.
